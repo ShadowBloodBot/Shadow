@@ -6,7 +6,14 @@
     "HECS & Bonus Income — Lender Arbitrage",
     "Self-Employed NPR & Add-Back Architecture",
     "Cross-Collateralisation Exit Trap",
-    "IO Expiry Without Servicing Bridge"
+    "IO Expiry Without Servicing Bridge",
+    "Trust Distribution Serviceability Split",
+    "SMSF Lease Related-Party Tripwire",
+    "Debt Recycling Redraw Contamination",
+    "Div 7A Repayment Cashflow Choke",
+    "Section 100A Family Distribution Audit",
+    "HECS Bonus Income Servicing Drag",
+    "LMI Capitalisation LVR Arbitrage"
   ],
   "weeks": [
     {
@@ -21,6 +28,19 @@
         "IO Expiry Without Servicing Bridge"
       ],
       "generated_at": "2026-06-09"
+    },
+    {
+      "week": "2026-W50",
+      "titles": [
+        "Trust Distribution Serviceability Split",
+        "SMSF Lease Related-Party Tripwire",
+        "Debt Recycling Redraw Contamination",
+        "Div 7A Repayment Cashflow Choke",
+        "Section 100A Family Distribution Audit",
+        "HECS Bonus Income Servicing Drag",
+        "LMI Capitalisation LVR Arbitrage"
+      ],
+      "generated_at": "2026-12-06"
     }
   ]
 }
