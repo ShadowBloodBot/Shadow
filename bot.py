@@ -76,7 +76,7 @@ TARGET_GUILD_ID = SHADOW_MAIN_GUILD_ID
 # ==========================================
 cogs_list = [
     "cogs.utility",
-    "cogs.war",
+    "cogs.wow_signup",
     "cogs.casino",
     "cogs.jtc",
     "cogs.audit_logs",

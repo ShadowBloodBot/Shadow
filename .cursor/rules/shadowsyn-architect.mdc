@@ -62,7 +62,7 @@ When delivering new or rewritten Python files:
 
 This is **Shadow**, a Discord bot for **ShadowSyn** — a private **multi-game** gaming community (not a single-game guild brand), deployed **active-active** on **ShadowMain** and **ShadowBackup**. See `.cursor/rules/shadow-dual-guild.mdc` — Backup must identically mirror Main for all Discord and bot work.
 
-**Community identity:** ShadowSyn plays many games over time (SAND, Arma, Rust, WoW, Dune, etc.). Quinfall-specific features (war signup) and SAND guide tooling exist because the group plays those games — **no single game is the server brand**. User-facing copy must not describe ShadowSyn as "a Quinfall guild" unless the text is explicitly about a Quinfall feature.
+**Community identity:** ShadowSyn plays many games over time (SAND, Arma, Rust, WoW, Dune, etc.). Game-specific features (WoW: Forever raid signup, Quinfall channels) and SAND guide tooling exist because the group plays those games — **no single game is the server brand**. User-facing copy must not describe ShadowSyn as "a Quinfall guild" unless the text is explicitly about a Quinfall feature.
 
 **Stack:** py-cord (git branch), Python 3.11, deployed to Railway with Docker. State persists to a `/data` volume via JSON files using atomic writes (write to `.tmp` then rename). There is a Railway-specific IPv4 socket patch in `bot.py` for voice gateway stability.
 
@@ -88,9 +88,9 @@ This is **Shadow**, a Discord bot for **ShadowSyn** — a private **multi-game**
 | `content_filter.py` | Message content moderation |
 | `utility.py` | Embed builder, role-claim buttons, Haste Facts |
 | `steam_tracker.py` | Steam new-release feed (genre-filtered threads) |
-| `war.py` | **Quinfall-specific** — war signup, class/stats, 20-man vanguard draft |
+| `wow_signup.py` | **WoW: Forever-specific** — `/wow_signup` raid and battleground signup (Sensational Shadow only), class/spec picker, leader roster draft |
 
-**Removed from bot** (do not resurrect without explicit order): `invest_*` mortgage/AU property cogs, `spire.py` (Slay the Spire), `tracker.py` (Arma Reforger FTA.gg kill-feed). Legacy data may remain under `data/` (`strategy_history.json`, `suburb*.json`, Railway `/data/kill_tracker_api.json`).
+**Removed from bot** (do not resurrect without explicit order): `invest_*` mortgage/AU property cogs, `spire.py` (Slay the Spire), `tracker.py` (Arma Reforger FTA.gg kill-feed), `war.py` (Quinfall war signup; replaced by `wow_signup.py`, old data stays in Railway `/data/wars.json`). Legacy data may remain under `data/` (`strategy_history.json`, `suburb*.json`, Railway `/data/kill_tracker_api.json`).
 
 **Architecture patterns:**
 
@@ -104,4 +104,4 @@ When given a cog to work on, read the whole file before touching anything.
 ## Game-specific cogs
 
 - **SAND** (`cogs/sand/`): follow `.cursor/rules/sand-bot.mdc` for implementation conventions.
-- **Quinfall** (`war.py`): game-specific; user-facing copy must not brand ShadowSyn as a Quinfall guild (see `shadowsyn-identity.mdc`).
+- **WoW: Forever** (`wow_signup.py`): game-specific; gated by the `sensational_shadow` registry role, pings the `wow` registry role. User-facing copy must not brand ShadowSyn as a WoW guild (see `shadowsyn-identity.mdc`).

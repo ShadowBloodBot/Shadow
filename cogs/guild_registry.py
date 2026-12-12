@@ -43,7 +43,15 @@ CHANNEL_KEYS = (
     "game_roles",
 )
 
-ROLE_KEYS = ("minion", "member", "admin_shadow", "silhouette", "wardogs")
+ROLE_KEYS = (
+    "minion",
+    "member",
+    "admin_shadow",
+    "silhouette",
+    "wardogs",
+    "sensational_shadow",
+    "wow",
+)
 
 _SHADOW_MAIN_CHANNELS: dict[str, int] = {
     "lobby": 974113723188912218,
@@ -71,6 +79,8 @@ _SHADOW_MAIN_ROLES: dict[str, int] = {
     "admin_shadow": 1214794734770323466,
     "silhouette": 1403928804891693187,
     "wardogs": 1536979035861553264,
+    "sensational_shadow": 960088893351415898,
+    "wow": 1477127006121623724,
 }
 
 _REPO_DATA = Path(__file__).resolve().parents[1] / "data"
@@ -325,6 +335,24 @@ def has_wardogs(
     if gid is None:
         return False
     rid = role_id(gid, "wardogs")
+    if rid is None:
+        return False
+    return any(role.id == rid for role in user.roles)
+
+
+def has_sensational_shadow(
+    user: discord.User | discord.Member | None,
+    guild_id: int | str | None = None,
+) -> bool:
+    """Owner or holder of the registry sensational_shadow role. No admin_shadow bypass."""
+    if is_owner(user):
+        return True
+    if not isinstance(user, discord.Member):
+        return False
+    gid = _guild_id_for_user(user, guild_id)
+    if gid is None:
+        return False
+    rid = role_id(gid, "sensational_shadow")
     if rid is None:
         return False
     return any(role.id == rid for role in user.roles)
