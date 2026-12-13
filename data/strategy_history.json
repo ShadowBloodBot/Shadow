@@ -6,7 +6,80 @@
     "HECS & Bonus Income — Lender Arbitrage",
     "Self-Employed NPR & Add-Back Architecture",
     "Cross-Collateralisation Exit Trap",
-    "IO Expiry Without Servicing Bridge"
+    "IO Expiry Without Servicing Bridge",
+    "SMSF LRBA Liquidity Covenant",
+    "Bucket Company Franking Drag",
+    "Part IVA Redraw Contamination",
+    "Guarantor DTI Shadow Liability",
+    "Alt-Doc BAS Income Gap",
+    "LMI Arbitrage at 88 LVR",
+    "Land Tax Stamp Duty Stack",
+    "Section 100A Trust Distribution Drag",
+    "SMSF LRBA Contribution Cap Squeeze",
+    "Div 7A Deposit Poisoning",
+    "DTI Ceiling With Hidden HEM Burn",
+    "Fixed Split Break-Cost Trap",
+    "Alt-Doc GST Turnover Mirage",
+    "Equity Release Buffer Leakage",
+    "Bucket Company Franking Trap",
+    "SMSF LRBA Bare Trust Choke Point",
+    "Debt Recycling Purpose Contamination",
+    "Part IVA Cash-Out Circularity",
+    "HECS Bonus Policy Servicing Split",
+    "LMI Arbitrage vs Stamp Duty Drag",
+    "Guarantor Exit and Cross-Security Lock",
+    "Unit Trust Debt Capacity Mismatch",
+    "Alt-Doc BAS Add-Back Ladder",
+    "Div 7A Loan Repayment Squeeze",
+    "Section 100A Family Split Audit",
+    "DTI Cap Equity Release Gridlock",
+    "Fixed Split Refix Shock",
+    "Trust Vesting Date Serviceability Cliff",
+    "SMSF Pension-Phase LRBA Compression",
+    "PAYG Bonus Shading Income Split",
+    "NPR Add-Back Director Wage Loop",
+    "Bucket Company UPE Div 7A Spill",
+    "APRA DTI Card Limit Guillotine",
+    "Land Tax Entity Threshold Mismatch",
+    "Trust Loss Quarantine and Servicing",
+    "SMSF LRBA Liquidity Wall",
+    "Part IVA Debt Recycling Boundary",
+    "NPR Add-Back Without Audit Noise",
+    "LMI Arbitrage Without Cross-Security",
+    "Alt-Doc BAS vs DTI Ceiling",
+    "SMSF LRBA Liquidity Haircut",
+    "Bucket Company Servicing Mirage",
+    "Section 100A Distribution Fallout",
+    "LMI Premium Equity Arbitrage",
+    "Alt-Doc BAS Income Mismatch",
+    "Guarantor Release LVR Snare",
+    "Trust UPE Servicing Contamination",
+    "SMSF Related-Party Lease Dead Zone",
+    "Redraw Debt Recycling Pollution",
+    "Div 7A Minimum Repayment Drag",
+    "Part IVA Round-Robin Refinance",
+    "HECS Bonus Shading Split",
+    "Fixed-Variable IO Cliff",
+    "Bucket Company Franking Capacity Lock",
+    "NPR Add-Back Cashflow Bridge",
+    "DTI Guarantor Compression",
+    "Cross-Collateral LVR Hostage",
+    "Low-Doc GST Turnover Mismatch",
+    "Land Tax Duty Stack Drag",
+    "Trust Distribution Serviceability Split",
+    "SMSF Lease Related-Party Tripwire",
+    "Debt Recycling Redraw Contamination",
+    "Div 7A Repayment Cashflow Choke",
+    "Section 100A Family Distribution Audit",
+    "HECS Bonus Income Servicing Drag",
+    "LMI Capitalisation LVR Arbitrage",
+    "Trust Appointer Control Gap",
+    "SMSF Related-Party Rate Reset",
+    "Debt Recycling Offset Sequencing",
+    "Franking Credit Servicing Mirage",
+    "RSU Vesting HECS Haircut",
+    "Security Substitution LVR Snare",
+    "Entity Duty Surcharge Stack"
   ],
   "weeks": [
     {
@@ -21,6 +94,149 @@
         "IO Expiry Without Servicing Bridge"
       ],
       "generated_at": "2026-06-09"
+    },
+    {
+      "week": "2026-W29",
+      "titles": [
+        "SMSF LRBA Liquidity Covenant",
+        "Bucket Company Franking Drag",
+        "Part IVA Redraw Contamination",
+        "Guarantor DTI Shadow Liability",
+        "Alt-Doc BAS Income Gap",
+        "LMI Arbitrage at 88 LVR",
+        "Land Tax Stamp Duty Stack"
+      ],
+      "generated_at": "2026-07-12"
+    },
+    {
+      "week": "2026-W33",
+      "titles": [
+        "Section 100A Trust Distribution Drag",
+        "SMSF LRBA Contribution Cap Squeeze",
+        "Div 7A Deposit Poisoning",
+        "DTI Ceiling With Hidden HEM Burn",
+        "Fixed Split Break-Cost Trap",
+        "Alt-Doc GST Turnover Mirage",
+        "Equity Release Buffer Leakage"
+      ],
+      "generated_at": "2026-08-09"
+    },
+    {
+      "week": "2026-W35",
+      "titles": [
+        "Bucket Company Franking Trap",
+        "SMSF LRBA Bare Trust Choke Point",
+        "Debt Recycling Purpose Contamination",
+        "Part IVA Cash-Out Circularity",
+        "HECS Bonus Policy Servicing Split",
+        "LMI Arbitrage vs Stamp Duty Drag",
+        "Guarantor Exit and Cross-Security Lock"
+      ],
+      "generated_at": "2026-08-23"
+    },
+    {
+      "week": "2026-W37",
+      "titles": [
+        "Unit Trust Debt Capacity Mismatch",
+        "Alt-Doc BAS Add-Back Ladder",
+        "Div 7A Loan Repayment Squeeze",
+        "Section 100A Family Split Audit",
+        "DTI Cap Equity Release Gridlock",
+        "Fixed Split Refix Shock",
+        "Land Tax Stamp Duty Stack"
+      ],
+      "generated_at": "2026-09-06"
+    },
+    {
+      "week": "2026-W38",
+      "titles": [
+        "Trust Vesting Date Serviceability Cliff",
+        "SMSF Pension-Phase LRBA Compression",
+        "PAYG Bonus Shading Income Split",
+        "NPR Add-Back Director Wage Loop",
+        "Bucket Company UPE Div 7A Spill",
+        "APRA DTI Card Limit Guillotine",
+        "Land Tax Entity Threshold Mismatch"
+      ],
+      "generated_at": "2026-09-13"
+    },
+    {
+      "week": "2026-W40",
+      "titles": [
+        "Trust Loss Quarantine and Servicing",
+        "SMSF LRBA Liquidity Wall",
+        "Part IVA Debt Recycling Boundary",
+        "Bucket Company Franking Drag",
+        "NPR Add-Back Without Audit Noise",
+        "LMI Arbitrage Without Cross-Security",
+        "Alt-Doc BAS vs DTI Ceiling"
+      ],
+      "generated_at": "2026-09-27"
+    },
+    {
+      "week": "2026-W41",
+      "titles": [
+        "SMSF LRBA Liquidity Haircut",
+        "Bucket Company Servicing Mirage",
+        "Section 100A Distribution Fallout",
+        "LMI Premium Equity Arbitrage",
+        "Alt-Doc BAS Income Mismatch",
+        "Land Tax Stamp Duty Stack",
+        "Guarantor Release LVR Snare"
+      ],
+      "generated_at": "2026-10-04"
+    },
+    {
+      "week": "2026-W44",
+      "titles": [
+        "Trust UPE Servicing Contamination",
+        "SMSF Related-Party Lease Dead Zone",
+        "Redraw Debt Recycling Pollution",
+        "Div 7A Minimum Repayment Drag",
+        "Part IVA Round-Robin Refinance",
+        "HECS Bonus Shading Split",
+        "Fixed-Variable IO Cliff"
+      ],
+      "generated_at": "2026-10-25"
+    },
+    {
+      "week": "2026-W49",
+      "titles": [
+        "Bucket Company Franking Capacity Lock",
+        "SMSF LRBA Liquidity Haircut",
+        "NPR Add-Back Cashflow Bridge",
+        "DTI Guarantor Compression",
+        "Cross-Collateral LVR Hostage",
+        "Low-Doc GST Turnover Mismatch",
+        "Land Tax Duty Stack Drag"
+      ],
+      "generated_at": "2026-11-29"
+    },
+    {
+      "week": "2026-W50",
+      "titles": [
+        "Trust Distribution Serviceability Split",
+        "SMSF Lease Related-Party Tripwire",
+        "Debt Recycling Redraw Contamination",
+        "Div 7A Repayment Cashflow Choke",
+        "Section 100A Family Distribution Audit",
+        "HECS Bonus Income Servicing Drag",
+        "LMI Capitalisation LVR Arbitrage"
+      ],
+      "generated_at": "2026-12-06"
+    },
+    {
+      "week": "2026-W51",
+      "titles": [
+        "Trust Appointer Control Gap",
+        "SMSF Related-Party Rate Reset",
+        "Debt Recycling Offset Sequencing",
+        "Franking Credit Servicing Mirage",
+        "RSU Vesting HECS Haircut",
+        "Security Substitution LVR Snare",
+        "Entity Duty Surcharge Stack"
+      ],
+      "generated_at": "2026-12-13"
     }
   ]
 }
